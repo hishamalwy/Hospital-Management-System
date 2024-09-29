@@ -1,0 +1,3 @@
+# Ignore Visual Studio temporary files, build results, and
+# folder created by VS Code or VS during compilation
+.vs/
