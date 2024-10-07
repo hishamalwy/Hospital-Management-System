@@ -9,15 +9,15 @@ public partial class Patient
 
     public string? MedicalHistory { get; set; }
 
-    public string? CurrentMedications { get; set; }
+    public string? Allergies { get; set; }
 
-    public string? InsuranceDetails { get; set; }
+    public string? CurrentMedications { get; set; }
 
     public string? EmergencyContact { get; set; }
 
-    public virtual ICollection<Appointment> Appointments { get; set; } = new List<Appointment>();
+    public DateTime? CreatedAt { get; set; }
 
-    public virtual ICollection<MedicalRecord> MedicalRecords { get; set; } = new List<MedicalRecord>();
+    public virtual ICollection<Appointment> Appointments { get; set; } = new List<Appointment>();
 
     public virtual User PatientNavigation { get; set; } = null!;
 }
