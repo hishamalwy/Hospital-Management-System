@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\ADMIN\\Desktop\\DEPI\\DEPI_FP\\Hospital-Management-System\\Hospital Management System.csproj": {}
+    "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\Hospital Management System.csproj": {}
   },
   "projects": {
-    "C:\\Users\\ADMIN\\Desktop\\DEPI\\DEPI_FP\\Hospital-Management-System\\Hospital Management System.csproj": {
+    "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\Hospital Management System.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ADMIN\\Desktop\\DEPI\\DEPI_FP\\Hospital-Management-System\\Hospital Management System.csproj",
+        "projectUniqueName": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\Hospital Management System.csproj",
         "projectName": "Hospital Management System",
-        "projectPath": "C:\\Users\\ADMIN\\Desktop\\DEPI\\DEPI_FP\\Hospital-Management-System\\Hospital Management System.csproj",
-        "packagesPath": "C:\\Users\\ADMIN\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ADMIN\\Desktop\\DEPI\\DEPI_FP\\Hospital-Management-System\\obj\\",
+        "projectPath": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\Hospital Management System.csproj",
+        "packagesPath": "C:\\Users\\hisha\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\ADMIN\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\hisha\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -50,9 +50,21 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
+            "BCrypt.Net-Next": {
+              "target": "Package",
+              "version": "[4.0.3, )"
+            },
+            "Microsoft.AspNetCore.Authentication.Negotiate": {
+              "target": "Package",
+              "version": "[8.0.10, )"
+            },
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.10, )"
+            },
             "Microsoft.EntityFrameWorkCore": {
               "target": "Package",
-              "version": "[8.0.8, )"
+              "version": "[8.0.10, )"
             },
             "Microsoft.EntityFrameWorkCore.design": {
               "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
@@ -69,6 +81,14 @@
               "suppressParent": "All",
               "target": "Package",
               "version": "[8.0.8, )"
+            },
+            "Microsoft.VisualStudio.Web.CodeGeneration.Design": {
+              "target": "Package",
+              "version": "[8.0.6, )"
+            },
+            "Portable.BouncyCastle": {
+              "target": "Package",
+              "version": "[1.9.0, )"
             }
           },
           "imports": [
@@ -90,7 +110,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.400/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.403/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
