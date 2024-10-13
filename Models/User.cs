@@ -1,27 +1,28 @@
-﻿using System;
-using System.Collections.Generic;
-
-namespace Hospital_Management_System.Models;
+﻿namespace Hospital_Management_System.Models;
 
 public partial class User
 {
     public int UserId { get; set; }
 
-    public string Username { get; set; } = null!;
-
-    public string Password { get; set; } = null!;
+    public string? FullName { get; set; }
 
     public string Email { get; set; } = null!;
 
-    public int RoleId { get; set; }
+    public string PasswordHash { get; set; } = null!;
 
-    public string PhoneNumber { get; set; } = null!;
+    public string? Role { get; set; }
 
-    public DateTime? CreatedDate { get; set; }
+    public string? Phone { get; set; }
+
+    public DateOnly? DateOfBirth { get; set; }
+
+    public string? Gender { get; set; }
+
+    public DateTime? CreatedAt { get; set; }
 
     public virtual Doctor? Doctor { get; set; }
 
     public virtual Patient? Patient { get; set; }
 
-    public virtual ICollection<Schedule> Schedules { get; set; } = new List<Schedule>();
+
 }
