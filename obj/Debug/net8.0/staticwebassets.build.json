@@ -1,6 +1,10 @@
 {
   "Version": 1,
+<<<<<<< HEAD
   "Hash": "r/n+ch71092R37TBMm1FmQSUiz8hBASkfU/04SOmm3Y=",
+=======
+  "Hash": "mkCjvxi9Jskraj32+GEtR5yTwBaw6ktcQwNeOk22EuU=",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
   "Source": "Hospital Management System",
   "BasePath": "_content/Hospital Management System",
   "Mode": "Default",
@@ -10,17 +14,28 @@
     {
       "Name": "Hospital Management System\\wwwroot",
       "Source": "Hospital Management System",
+<<<<<<< HEAD
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "Pattern": "**"
     }
   ],
   "Assets": [
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\obj\\Debug\\net8.0\\scopedcss\\bundle\\Hospital Management System.styles.css",
       "SourceId": "Hospital Management System",
       "SourceType": "Computed",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\obj\\Debug\\net8.0\\scopedcss\\bundle\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\obj\\Debug\\net8.0\\scopedcss\\bundle\\Hospital Management System.styles.css",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Computed",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\obj\\Debug\\net8.0\\scopedcss\\bundle\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "Hospital Management System.styles.css",
       "AssetKind": "All",
@@ -33,6 +48,7 @@
       "AssetTraitValue": "ApplicationBundle",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
+<<<<<<< HEAD
       "OriginalItemSpec": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\obj\\Debug\\net8.0\\scopedcss\\bundle\\Hospital Management System.styles.css"
     },
     {
@@ -40,6 +56,15 @@
       "SourceId": "Hospital Management System",
       "SourceType": "Computed",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\",
+=======
+      "OriginalItemSpec": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\obj\\Debug\\net8.0\\scopedcss\\bundle\\Hospital Management System.styles.css"
+    },
+    {
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\Hospital Management System.bundle.scp.css",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Computed",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "Hospital Management System.bundle.scp.css",
       "AssetKind": "All",
@@ -52,6 +77,7 @@
       "AssetTraitValue": "ProjectBundle",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
+<<<<<<< HEAD
       "OriginalItemSpec": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\Hospital Management System.bundle.scp.css"
     },
     {
@@ -97,6 +123,15 @@
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "OriginalItemSpec": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\Hospital Management System.bundle.scp.css"
+    },
+    {
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\css\\site.css",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "css/site.css",
       "AssetKind": "All",
@@ -112,10 +147,17 @@
       "OriginalItemSpec": "wwwroot\\css\\site.css"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\favicon.ico",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\favicon.ico",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "favicon.ico",
       "AssetKind": "All",
@@ -131,6 +173,7 @@
       "OriginalItemSpec": "wwwroot\\favicon.ico"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\img\\undraw_posting_photo.svg",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
@@ -363,6 +406,12 @@
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\js\\site.js",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "js/site.js",
       "AssetKind": "All",
@@ -378,10 +427,17 @@
       "OriginalItemSpec": "wwwroot\\js\\site.js"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.css",
       "AssetKind": "All",
@@ -397,10 +453,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.css.map",
       "AssetKind": "All",
@@ -416,10 +479,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.min.css",
       "AssetKind": "All",
@@ -435,10 +505,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.min.css.map",
       "AssetKind": "All",
@@ -454,10 +531,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.css",
       "AssetKind": "All",
@@ -473,10 +557,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.css.map",
       "AssetKind": "All",
@@ -492,10 +583,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.min.css",
       "AssetKind": "All",
@@ -511,10 +609,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap.rtl.min.css.map",
       "AssetKind": "All",
@@ -530,10 +635,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.css",
       "AssetKind": "All",
@@ -549,10 +661,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.css.map",
       "AssetKind": "All",
@@ -568,10 +687,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.min.css",
       "AssetKind": "All",
@@ -587,10 +713,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.min.css.map",
       "AssetKind": "All",
@@ -606,10 +739,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.css",
       "AssetKind": "All",
@@ -625,10 +765,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.css.map",
       "AssetKind": "All",
@@ -644,10 +791,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css",
       "AssetKind": "All",
@@ -663,10 +817,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-grid.rtl.min.css.map",
       "AssetKind": "All",
@@ -682,10 +843,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.css",
       "AssetKind": "All",
@@ -701,10 +869,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.css.map",
       "AssetKind": "All",
@@ -720,10 +895,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.min.css",
       "AssetKind": "All",
@@ -739,10 +921,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.min.css.map",
       "AssetKind": "All",
@@ -758,10 +947,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.css",
       "AssetKind": "All",
@@ -777,10 +973,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.css.map",
       "AssetKind": "All",
@@ -796,10 +999,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css",
       "AssetKind": "All",
@@ -815,10 +1025,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map",
       "AssetKind": "All",
@@ -834,10 +1051,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.css",
       "AssetKind": "All",
@@ -853,10 +1077,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.css.map",
       "AssetKind": "All",
@@ -872,10 +1103,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.min.css",
       "AssetKind": "All",
@@ -891,10 +1129,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.min.css.map",
       "AssetKind": "All",
@@ -910,10 +1155,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.css",
       "AssetKind": "All",
@@ -929,10 +1181,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.css.map",
       "AssetKind": "All",
@@ -948,10 +1207,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css",
       "AssetKind": "All",
@@ -967,10 +1233,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/css/bootstrap-utilities.rtl.min.css.map",
       "AssetKind": "All",
@@ -986,10 +1259,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.js",
       "AssetKind": "All",
@@ -1005,10 +1285,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.js.map",
       "AssetKind": "All",
@@ -1024,10 +1311,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.min.js",
       "AssetKind": "All",
@@ -1043,10 +1337,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.bundle.min.js.map",
       "AssetKind": "All",
@@ -1062,10 +1363,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.js",
       "AssetKind": "All",
@@ -1081,10 +1389,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.js.map",
       "AssetKind": "All",
@@ -1100,10 +1415,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.min.js",
       "AssetKind": "All",
@@ -1119,10 +1441,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.esm.min.js.map",
       "AssetKind": "All",
@@ -1138,10 +1467,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.js",
       "AssetKind": "All",
@@ -1157,10 +1493,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.js.map",
       "AssetKind": "All",
@@ -1176,10 +1519,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.min.js",
       "AssetKind": "All",
@@ -1195,10 +1545,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/dist/js/bootstrap.min.js.map",
       "AssetKind": "All",
@@ -1214,10 +1571,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\LICENSE",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/bootstrap/LICENSE",
       "AssetKind": "All",
@@ -1233,10 +1597,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\bootstrap\\LICENSE"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\jquery\\dist\\jquery.js",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/jquery/dist/jquery.js",
       "AssetKind": "All",
@@ -1252,10 +1623,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\dist\\jquery.js"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/jquery/dist/jquery.min.js",
       "AssetKind": "All",
@@ -1271,10 +1649,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\dist\\jquery.min.js"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/jquery/dist/jquery.min.map",
       "AssetKind": "All",
@@ -1290,10 +1675,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\dist\\jquery.min.map"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\jquery\\LICENSE.txt",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/jquery/LICENSE.txt",
       "AssetKind": "All",
@@ -1309,10 +1701,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery\\LICENSE.txt"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/jquery-validation/dist/additional-methods.js",
       "AssetKind": "All",
@@ -1328,10 +1727,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/jquery-validation/dist/additional-methods.min.js",
       "AssetKind": "All",
@@ -1347,10 +1753,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/jquery-validation/dist/jquery.validate.js",
       "AssetKind": "All",
@@ -1366,10 +1779,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/jquery-validation/dist/jquery.validate.min.js",
       "AssetKind": "All",
@@ -1385,10 +1805,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/jquery-validation/LICENSE.md",
       "AssetKind": "All",
@@ -1404,10 +1831,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation\\LICENSE.md"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js",
       "AssetKind": "All",
@@ -1423,10 +1857,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.min.js",
       "AssetKind": "All",
@@ -1442,10 +1883,17 @@
       "OriginalItemSpec": "wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
     },
     {
+<<<<<<< HEAD
       "Identity": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
       "SourceId": "Hospital Management System",
       "SourceType": "Discovered",
       "ContentRoot": "C:\\Users\\hisha\\Desktop\\DEPI_FP\\Hospital-Management-System\\wwwroot\\",
+=======
+      "Identity": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "SourceId": "Hospital Management System",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\asus\\Desktop\\D\\Hospital-Management-System\\wwwroot\\",
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
       "BasePath": "_content/Hospital Management System",
       "RelativePath": "lib/jquery-validation-unobtrusive/LICENSE.txt",
       "AssetKind": "All",
