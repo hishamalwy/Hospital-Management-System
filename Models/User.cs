@@ -1,7 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-
-namespace Hospital_Management_System.Models;
+﻿namespace Hospital_Management_System.Models;
 
 public partial class User
 {
@@ -26,4 +23,9 @@ public partial class User
     public virtual Doctor? Doctor { get; set; }
 
     public virtual Patient? Patient { get; set; }
+<<<<<<< HEAD
+
+
+=======
+>>>>>>> b781995b7d13b8ca55b8c82b30490c291ade887a
 }

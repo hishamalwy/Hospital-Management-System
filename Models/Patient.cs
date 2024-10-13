@@ -1,7 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-
-namespace Hospital_Management_System.Models;
+﻿namespace Hospital_Management_System.Models;
 
 public partial class Patient
 {

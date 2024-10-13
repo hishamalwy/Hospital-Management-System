@@ -1,0 +1,24 @@
+﻿@model Hospital_Management_System.Models.Patient
+
+@{
+    ViewBag.Title = "Patient Profile";
+}
+
+<h2>Patient Profile</h2>
+
+<div>
+    <h4>User Information</h4>
+    <p><strong>Full Name:</strong> @Model.PatientNavigation.FullName</p>
+    <p><strong>Email:</strong> @Model.PatientNavigation.Email</p>
+    <p><strong>Phone:</strong> @Model.PatientNavigation.Phone</p>
+    <p><strong>Date of Birth:</strong> @Model.PatientNavigation.DateOfBirth?.ToShortDateString()</p>
+    <p><strong>Gender:</strong> @Model.PatientNavigation.Gender</p>
+
+    <h4>Patient Information</h4>
+    <p><strong>Medical History:</strong> @Model.MedicalHistory</p>
+    <p><strong>Allergies:</strong> @Model.Allergies</p>
+    <p><strong>Current Medications:</strong> @Model.CurrentMedications</p>
+    <p><strong>Emergency Contact:</strong> @Model.EmergencyContact</p>
+</div>
+
+<a href="@Url.Action("Edit", "Patient", new { id = Model.PatientId })" class="btn btn-primary">Edit Profile</a>
